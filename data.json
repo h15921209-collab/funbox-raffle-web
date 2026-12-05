@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 17:47:49",
+  "last_updated": "2026-12-05 22:34:22",
   "preferences": {
     "cities": [
       "高雄市"
@@ -9,91 +9,7 @@
     "user_id": "U4685d2341ce8857c5c7c85c6df1b092f",
     "updated_at": "2026-11-03T00:10:46.743Z"
   },
-  "active_events": [
-    {
-      "post_id": "store_54_794199601041328863",
-      "brand": "funbox",
-      "store_id": "store_54",
-      "store_name": "Funbox 高雄大遠百",
-      "city": "高雄市",
-      "region": "south",
-      "product_title": "戰鬥陀螺 (Beyblade X) 熱門商品限定抽選",
-      "period": "依貼文公告時限",
-      "status": "ACTIVE",
-      "status_display": "[登記進行中] (距截止剩餘 3 小時)",
-      "pickup_address": "請參閱原貼文門市說明",
-      "line_account": "@204edsnm",
-      "line_url": "https://line.me/R/ti/p/@204edsnm",
-      "fb_url": "https://www.facebook.com/share/1Asnih4jRc/?mibextid=wwXIfr",
-      "direct_links": [
-        "https://lin.ee/Z3rirzr",
-        "https://lin.ee/QjE1o6p"
-      ],
-      "items_with_links": [
-        {
-          "name": "豪華改造組",
-          "url": "https://lin.ee/Z3rirzr"
-        }
-      ],
-      "start_dt": "2026-12-04T11:00:00",
-      "end_dt": "2026-12-05T21:00:00",
-      "publish_dt": null
-    },
-    {
-      "post_id": "store_62_7386617291895522621",
-      "brand": "funbox",
-      "store_id": "store_62",
-      "store_name": "Funbox 義大二館",
-      "city": "高雄市",
-      "region": "south",
-      "product_title": "戰鬥陀螺 (Beyblade X) 熱門商品限定抽選",
-      "period": "依貼文公告時限",
-      "status": "ACTIVE",
-      "status_display": "[登記進行中] (距截止剩餘 3 小時)",
-      "pickup_address": "請參閱原貼文門市說明",
-      "line_account": "@bxd6822t",
-      "line_url": "https://line.me/R/ti/p/@bxd6822t",
-      "fb_url": "https://www.facebook.com/share/1BwVM2Q3UP",
-      "direct_links": [
-        "https://lin.ee/oNOREaA",
-        "https://lin.ee/PIyaIMv"
-      ],
-      "items_with_links": [
-        {
-          "name": "豪華改造組",
-          "url": "https://lin.ee/oNOREaA"
-        }
-      ],
-      "start_dt": "2026-12-04T11:00:00",
-      "end_dt": "2026-12-05T21:00:00",
-      "publish_dt": null
-    },
-    {
-      "post_id": "store_63_5368840166949972029",
-      "brand": "funbox",
-      "store_id": "store_63",
-      "store_name": "Funbox 義享天地",
-      "city": "高雄市",
-      "region": "south",
-      "product_title": "戰鬥陀螺 (Beyblade X) 熱門商品限定抽選",
-      "period": "依貼文公告時限",
-      "status": "ACTIVE",
-      "status_display": "[登記進行中] (距截止剩餘 3 小時)",
-      "pickup_address": "請參閱原貼文門市說明",
-      "line_account": "@777nkbeo",
-      "line_url": "https://line.me/R/ti/p/@777nkbeo",
-      "fb_url": "https://www.facebook.com/share/1EGnZY5Wad/",
-      "direct_links": [
-        "https://lin.ee/UZDpkru",
-        "https://lin.ee/VVM2FNW",
-        "https://lin.ee/oTW9ybT"
-      ],
-      "items_with_links": [],
-      "start_dt": "2026-12-04T11:00:00",
-      "end_dt": "2026-12-05T21:00:00",
-      "publish_dt": null
-    }
-  ],
+  "active_events": [],
   "history_events": [
     {
       "post_id": "seen_posts",
@@ -841,7 +757,7 @@
   "stats": {
     "total_stores": 73,
     "monitored_stores": 71,
-    "active_events_count": 3,
+    "active_events_count": 0,
     "history_count": 1
   }
 }
