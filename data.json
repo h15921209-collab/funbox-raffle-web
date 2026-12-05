@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 04:04:13",
+  "last_updated": "2026-12-05 08:49:17",
   "preferences": {
     "cities": [
       "高雄市"
@@ -11,7 +11,28 @@
   },
   "active_events": [
     {
-      "post_id": "store_54_4786451096526073849",
+      "post_id": "100033181436285",
+      "brand": "funbox",
+      "store_id": "store_50",
+      "store_name": "Funbox 高雄漢神",
+      "city": "高雄市",
+      "region": "south",
+      "product_title": "戰鬥陀螺 (Beyblade X) 熱門商品限定抽選",
+      "period": "依貼文公告時限",
+      "status": "ACTIVE",
+      "status_display": "[最新公告] 請留意貼文公布時限",
+      "pickup_address": "請參閱原貼文門市說明",
+      "line_account": "@897upgfr",
+      "line_url": "https://line.me/R/ti/p/@897upgfr",
+      "fb_url": "https://www.facebook.com/share/1LrCbM7p9k/?mibextid=wwXIfr",
+      "direct_links": [],
+      "items_with_links": [],
+      "start_dt": null,
+      "end_dt": null,
+      "publish_dt": "2026-12-03T09:54:43"
+    },
+    {
+      "post_id": "store_54_2490806191695459174",
       "brand": "funbox",
       "store_id": "store_54",
       "store_name": "Funbox 高雄大遠百",
@@ -20,7 +41,7 @@
       "product_title": "戰鬥陀螺 (Beyblade X) 熱門商品限定抽選",
       "period": "依貼文公告時限",
       "status": "ACTIVE",
-      "status_display": "[登記進行中] (距截止剩餘 16 小時)",
+      "status_display": "[登記進行中] (距截止剩餘 12 小時)",
       "pickup_address": "請參閱原貼文門市說明",
       "line_account": "@204edsnm",
       "line_url": "https://line.me/R/ti/p/@204edsnm",
@@ -40,7 +61,7 @@
       "publish_dt": null
     },
     {
-      "post_id": "store_62_1897100813931664079",
+      "post_id": "store_62_1283337064743083403",
       "brand": "funbox",
       "store_id": "store_62",
       "store_name": "Funbox 義大二館",
@@ -49,7 +70,7 @@
       "product_title": "戰鬥陀螺 (Beyblade X) 熱門商品限定抽選",
       "period": "依貼文公告時限",
       "status": "ACTIVE",
-      "status_display": "[登記進行中] (距截止剩餘 16 小時)",
+      "status_display": "[登記進行中] (距截止剩餘 12 小時)",
       "pickup_address": "請參閱原貼文門市說明",
       "line_account": "@bxd6822t",
       "line_url": "https://line.me/R/ti/p/@bxd6822t",
@@ -69,7 +90,7 @@
       "publish_dt": null
     },
     {
-      "post_id": "store_63_654106742634725928",
+      "post_id": "store_63_640244321867684309",
       "brand": "funbox",
       "store_id": "store_63",
       "store_name": "Funbox 義享天地",
@@ -78,7 +99,7 @@
       "product_title": "戰鬥陀螺 (Beyblade X) 熱門商品限定抽選",
       "period": "依貼文公告時限",
       "status": "ACTIVE",
-      "status_display": "[登記進行中] (距截止剩餘 16 小時)",
+      "status_display": "[登記進行中] (距截止剩餘 12 小時)",
       "pickup_address": "請參閱原貼文門市說明",
       "line_account": "@777nkbeo",
       "line_url": "https://line.me/R/ti/p/@777nkbeo",
@@ -841,7 +862,7 @@
   "stats": {
     "total_stores": 73,
     "monitored_stores": 71,
-    "active_events_count": 3,
+    "active_events_count": 4,
     "history_count": 1
   }
 }
